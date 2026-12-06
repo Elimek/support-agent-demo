@@ -1,0 +1,22 @@
+# Placeholder host 1.2.3.4.nip.io is not a real server.
+# Replace 1.2.3.4 with the VPS public IP before you use this Ingress
+# (example: 203.0.113.10.nip.io), or use a DNS name that points at the VPS.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: support-agent-demo
+  annotations:
+    traefik.ingress.kubernetes.io/router.entrypoints: web
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: 1.2.3.4.nip.io # REPLACE with <vps-public-ip>.nip.io
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: support-agent-demo
+                port:
+                  number: 80

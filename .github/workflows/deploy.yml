@@ -1,0 +1,88 @@
+# Build and push ghcr.io/elimek/support-agent-demo:latest, then apply k8s/.
+# The image name is hardcoded in lowercase. GHCR package names are lowercase.
+#
+# GitHub Actions secret KUBECONFIG is the base64 of a kubeconfig whose
+# cluster server is https://<vps-public-ip>:6443, not https://127.0.0.1:6443.
+# This workflow does not print the kubeconfig.
+
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-main
+  cancel-in-progress: false
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Score the deterministic draft agent
+        run: |
+          uvicorn app.main:app --host 127.0.0.1 --port 8000 &
+          ready=0
+          for _ in $(seq 1 20); do
+            if curl -sf http://127.0.0.1:8000/health >/dev/null; then
+              ready=1
+              break
+            fi
+            sleep 1
+          done
+          test "$ready" = 1
+          python eval/run_eval.py
+
+  deploy:
+    needs: eval
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Log in to GHCR
+        run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+
+      - name: Build and push image
+        run: |
+          IMAGE=ghcr.io/elimek/support-agent-demo:latest
+          docker build -t "$IMAGE" .
+          docker push "$IMAGE"
+
+      - name: Install kubectl
+        run: |
+          version="$(curl -fsSL https://dl.k8s.io/release/stable.txt)"
+          curl -fsSL -o kubectl "https://dl.k8s.io/release/${version}/bin/linux/amd64/kubectl"
+          sudo install -m 0755 kubectl /usr/local/bin/kubectl
+          kubectl version --client
+
+      - name: Write kubeconfig
+        env:
+          KUBECONFIG_B64: ${{ secrets.KUBECONFIG }}
+        run: |
+          mkdir -p "$HOME/.kube"
+          printf '%s' "$KUBECONFIG_B64" | base64 -d > "$HOME/.kube/config"
+          chmod 600 "$HOME/.kube/config"
+
+      - name: Deploy to k3s
+        run: |
+          kubectl apply -f k8s/deployment.yaml -f k8s/service.yaml -f k8s/ingress.yaml
+          kubectl rollout restart deployment/support-agent-demo
+          kubectl rollout status deployment/support-agent-demo --timeout=180s

@@ -1,0 +1,42 @@
+[
+  {
+    "sku": "BRM-SOL-40",
+    "name": "Station 40 soldering station",
+    "summary": "BRM-SOL-40 Station 40 is a 40W iron sold with a stand and one spare tip. The price is 64.00 USD."
+  },
+  {
+    "sku": "BRM-KIT-100",
+    "name": "Mote microcontroller kit",
+    "summary": "BRM-KIT-100 Mote is a beginner board with USB-C, eight LEDs, and a mini breadboard. The price is 28.00 USD."
+  },
+  {
+    "sku": "BRM-SENS-TH",
+    "name": "Bench thermo-hygro module",
+    "summary": "BRM-SENS-TH is an I2C module on 3.3V logic for the Mote kit. The price is 12.00 USD."
+  },
+  {
+    "sku": "BRM-PSU-30",
+    "name": "Span 30 bench supply",
+    "summary": "BRM-PSU-30 Span 30 is a bench supply with a dual display. The price is 89.00 USD."
+  },
+  {
+    "sku": "BRM-TOOL-120",
+    "name": "Flush cutters",
+    "summary": "BRM-TOOL-120 flush cutters are 120mm side cutters. The price is 9.50 USD."
+  },
+  {
+    "sku": "BRM-WIRE-22",
+    "name": "22 AWG hook-up wire",
+    "summary": "BRM-WIRE-22 is six colors of 22 AWG wire, 10 meters each. The price is 14.00 USD."
+  },
+  {
+    "sku": "BRM-BRD-400",
+    "name": "400-tie solderless breadboard",
+    "summary": "BRM-BRD-400 is a 400-tie solderless breadboard. The price is 6.00 USD."
+  },
+  {
+    "sku": "BRM-FUME-12",
+    "name": "Mini fume extractor",
+    "summary": "BRM-FUME-12 is a small fan with a carbon filter. The price is 32.00 USD."
+  }
+]

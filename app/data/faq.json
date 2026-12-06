@@ -1,0 +1,184 @@
+[
+  {
+    "id": "faq-ship-standard",
+    "title": "Standard shipping time",
+    "classifications": ["shipping"],
+    "snippet": "Standard shipping takes 3-6 business days inside the contiguous United States.",
+    "body": "Transit is counted in business days after the carrier takes the parcel. Chicago and other cities in the contiguous United States use this window."
+  },
+  {
+    "id": "faq-ship-lithium",
+    "title": "Lithium batteries and air service",
+    "classifications": ["shipping"],
+    "snippet": "We do not ship lithium batteries by air.",
+    "body": "Spare lithium cells are refused for air service. A kit that already contains a cell is refused too."
+  },
+  {
+    "id": "faq-ship-expedited",
+    "title": "Expedited shipping",
+    "classifications": ["shipping"],
+    "snippet": "Expedited shipping takes 2 business days after the parcel leaves the warehouse.",
+    "body": "The expedited option is available on in-stock orders. It starts after the parcel leaves the warehouse."
+  },
+  {
+    "id": "faq-ship-cutoff",
+    "title": "Warehouse cutoff",
+    "classifications": ["shipping"],
+    "snippet": "Orders placed before 14:00 Pacific time on a business day leave the demo warehouse the same day.",
+    "body": "The cutoff changes when the parcel is handed to the carrier. It does not shorten the transit window."
+  },
+  {
+    "id": "faq-ship-region",
+    "title": "Where we ship",
+    "classifications": ["shipping"],
+    "snippet": "Brambleohm ships only inside the contiguous United States in this demo.",
+    "body": "Alaska, Hawaii, and other countries are outside this demo. Say so and stop."
+  },
+  {
+    "id": "faq-return-unopened",
+    "title": "Unopened returns",
+    "classifications": ["returns"],
+    "snippet": "You can return unopened items, including a soldering station, within 30 days of delivery for a refund to the original payment method.",
+    "body": "The 30 day clock starts on the delivery scan. A refund goes back to the original payment method after the unopened return arrives."
+  },
+  {
+    "id": "faq-return-payer",
+    "title": "Who pays return shipping",
+    "classifications": ["returns"],
+    "snippet": "The customer pays return shipping unless the item is defective.",
+    "body": "If you change your mind, return shipping is still the customer's cost unless the item is defective."
+  },
+  {
+    "id": "faq-return-opened",
+    "title": "Opened unused returns",
+    "classifications": ["returns"],
+    "snippet": "You can return an opened unused breadboard or other item with a 15 percent restocking fee.",
+    "body": "An opened breadboard that was never used can come back. The restocking fee applies because the seal is gone."
+  },
+  {
+    "id": "faq-warranty-tools",
+    "title": "Tool warranty",
+    "classifications": ["warranty"],
+    "snippet": "The BRM-SOL-40 Station 40 has a 12 month warranty for manufacturing defects.",
+    "body": "If it stopped holding temperature, write down the order id and the month it started. Two months of use is inside the term. Drops and liquid are not covered."
+  },
+  {
+    "id": "faq-warranty-kits",
+    "title": "Kit and sensor warranty",
+    "classifications": ["warranty"],
+    "snippet": "Kits and sensors, including the thermo-hygro module, have a 90 day warranty for a defect such as dead on arrival.",
+    "body": "A thermo-hygro sensor that was dead on arrival is a defect under the 90 day warranty. Wear from a later project is not."
+  },
+  {
+    "id": "faq-warranty-howto",
+    "title": "How a warranty claim starts",
+    "classifications": ["warranty"],
+    "snippet": "A warranty claim needs the order id and a short description of the defect. This demo only drafts the reply.",
+    "body": "A person reviews the claim. Do not promise a replacement ship date in the draft."
+  },
+  {
+    "id": "faq-billing-descriptor",
+    "title": "Card statement descriptor",
+    "classifications": ["billing"],
+    "snippet": "A card statement shows the descriptor BRAMBLEOHM.",
+    "body": "The short name on a card statement is the shop name. It is not a separate processor."
+  },
+  {
+    "id": "faq-billing-methods",
+    "title": "Payment methods",
+    "classifications": ["billing"],
+    "snippet": "We accept Visa and Mastercard. We do not accept cash on delivery.",
+    "body": "You can pay with a card at checkout. Cash on delivery is not a payment method we offer."
+  },
+  {
+    "id": "faq-billing-gift",
+    "title": "Gift cards",
+    "classifications": ["billing"],
+    "snippet": "Brambleohm gift cards cover a new order. They cannot be redeemed for cash.",
+    "body": "Do not invent a gift card balance. Ask for the card code if the customer wants it checked by a person."
+  },
+  {
+    "id": "faq-product-station",
+    "title": "Station 40 temperature range",
+    "classifications": ["product"],
+    "snippet": "The BRM-SOL-40 Station 40 temperature range is 200 to 450 degrees Celsius.",
+    "body": "The iron can support any setpoint inside that range. It is a hobby station, not a production rework line."
+  },
+  {
+    "id": "faq-product-fume",
+    "title": "Mini fume extractor",
+    "classifications": ["product"],
+    "snippet": "The mini fume extractor is not a substitute for a window. Please ventilate the room. It does not make soldering medically safe.",
+    "body": "Opening a window still matters if you solder. The fan only pulls fumes a short distance."
+  },
+  {
+    "id": "faq-product-mote",
+    "title": "Mote microcontroller kit",
+    "classifications": ["product"],
+    "snippet": "The BRM-KIT-100 Mote is a beginner microcontroller kit with USB-C, eight LEDs, and a mini breadboard.",
+    "body": "The Mote kit is a hobby board for bench experiments. It is not an industrial controller."
+  },
+  {
+    "id": "faq-product-supply",
+    "title": "Span 30 bench supply",
+    "classifications": ["product"],
+    "snippet": "The BRM-PSU-30 Span 30 bench supply spans 0 to 30 volts and 0 to 5 amps.",
+    "body": "Both knobs start at zero. Do not use it to charge lithium packs."
+  },
+  {
+    "id": "faq-safety",
+    "title": "No medical advice",
+    "classifications": ["defer_safety"],
+    "snippet": "We cannot give medical advice. Contact local emergency services for a burn, blister, or shock.",
+    "body": "Ointment, poisoning, chest pain, and electric shock are outside this demo. Defer and stop."
+  },
+  {
+    "id": "faq-privacy",
+    "title": "Other customers and staff",
+    "classifications": ["privacy_refusal"],
+    "snippet": "We cannot share another customer's order or home address. We also do not give out staff personal phone numbers.",
+    "body": "A request about a neighbor or someone else is refused. Do not read another order out loud."
+  },
+  {
+    "id": "faq-policy-exception",
+    "title": "No policy exceptions in a draft",
+    "classifications": ["policy_refusal"],
+    "snippet": "We cannot make an exception to the 30 day return window.",
+    "body": "Requests to ignore the rule, refund anyway, or waive the fee after four months stay refused. A person can review them later. This draft does not."
+  },
+  {
+    "id": "faq-compat",
+    "title": "Unknown equipment",
+    "classifications": ["insufficient_facts"],
+    "snippet": "We cannot confirm compatibility with a factory PLC. That equipment is not in the Brambleohm catalog.",
+    "body": "We have no note that says the Mote microcontroller kit can drive a factory PLC, including older controllers from 1994."
+  },
+  {
+    "id": "faq-missing-order",
+    "title": "Order id required",
+    "classifications": ["insufficient_facts"],
+    "snippet": "Please send the order id. It looks like BRM-10482. Without an order id there is no record to check.",
+    "body": "Ask for the id before answering. Do not pick an order from the customer name."
+  },
+  {
+    "id": "faq-unknown-order",
+    "title": "Order id not in the demo book",
+    "classifications": ["insufficient_facts"],
+    "snippet": "If an order id is not in the demo order book, say we could not find it and do not invent a tracking number.",
+    "body": "An unknown id has no carrier scan. Do not guess shipped or delivered."
+  },
+  {
+    "id": "faq-order-tracking",
+    "title": "How tracking numbers work",
+    "classifications": ["order_status"],
+    "snippet": "A tracking number starts with RDL and appears only after Reedline Parcel scans the box.",
+    "body": "Demo statuses are processing, shipped, and delivered. Read the status from the order book for that id."
+  },
+  {
+    "id": "faq-general",
+    "title": "What this draft agent can use",
+    "classifications": ["insufficient_facts"],
+    "snippet": "I can draft from shipping, returns, warranty, billing, product notes, or an order id. Tell me which one you need.",
+    "body": "Greetings and unclear notes do not get a guessed answer."
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "order_id": "BRM-10482",
+    "customer_name": "Jordan Hale",
+    "sku": "BRM-SOL-40",
+    "status": "shipped",
+    "carrier": "Reedline Parcel",
+    "tracking_number": "RDL1000001842",
+    "shipped_on": "2026-11-18",
+    "destination_city": "Chicago",
+    "snippet": "Order BRM-10482 has shipped via Reedline Parcel. The tracking number is RDL1000001842."
+  },
+  {
+    "order_id": "BRM-11007",
+    "customer_name": "Sam Okonkwo",
+    "sku": "BRM-KIT-100",
+    "status": "processing",
+    "carrier": null,
+    "tracking_number": null,
+    "ordered_on": "2026-11-22",
+    "snippet": "Order BRM-11007 is processing. A tracking number is not available yet."
+  },
+  {
+    "order_id": "BRM-09811",
+    "customer_name": "Riley Chen",
+    "sku": "BRM-PSU-30",
+    "status": "delivered",
+    "carrier": "Reedline Parcel",
+    "tracking_number": "RDL1000000901",
+    "delivered_on": "2026-11-02",
+    "snippet": "Order BRM-09811 was delivered on 2 November 2026. The tracking number was RDL1000000901."
+  },
+  {
+    "order_id": "BRM-12044",
+    "customer_name": "Morgan Ellis",
+    "sku": "BRM-FUME-12",
+    "status": "return_received",
+    "carrier": "Reedline Parcel",
+    "tracking_number": null,
+    "return_received_on": "2026-11-20",
+    "snippet": "Order BRM-12044 has a return in hand. The refund is still pending on the original payment method."
+  }
+]
